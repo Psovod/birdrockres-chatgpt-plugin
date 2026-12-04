@@ -24,7 +24,7 @@
         "capabilities": [
           "Find properties by name",
           "Read work orders",
-          "Read working documents",
+          "Read documents and inspection statuses",
           "Read reports"
         ],
         "websiteURL": "https://birdrockres.com/",
@@ -33,7 +33,7 @@
         "defaultPrompt": [
           "Find and summarize work orders for a property.",
           "List recent reports for a property.",
-          "Summarize a Birdrock working document and link to it."
+          "Which kitchen items were marked Bad in a Birdrock inspection?"
         ]
       },
       "onboardingSkill": "./skills/birdrock-setup/SKILL.md"
