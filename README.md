@@ -7,7 +7,7 @@ One GitHub import keeps the Birdrock plugin package up to date in a ChatGPT work
 1. Open [ChatGPT Admin Console](https://admin.openai.com) and select the intended workspace.
 2. Go to **Plugins â†’ Add â†’ Import marketplace**.
 3. Set **Source** to `https://github.com/Psovod/birdrockres-chatgpt-plugin`. Leave **Path** blank and select branch `main` so updates can follow it.
-4. Authorize GitHub if prompted. The importing admin's GitHub account needs continued read access to this private repository.
+4. Authorize GitHub if ChatGPT prompts you. The public marketplace is available without a repository invitation.
 5. Review the import and choose who can install Birdrock in that workspace.
 
 [OpenAI marketplace import guide](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github)
