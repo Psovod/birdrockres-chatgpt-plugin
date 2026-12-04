@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "birdrock",
+  "version": "1.0.2",
+  "description": "Find Birdrock properties, working documents, and reports. Read and summarize records from your connected account with source links.",
+  "author": {
+    "name": "Birdrock",
+    "url": "https://birdrockres.com/"
+  },
+  "homepage": "https://birdrockres.com/",
+  "keywords": [
+    "property management",
+    "property reports",
+    "working documents"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Birdrock",
+        "shortDescription": "Properties, docs, and reports",
+        "longDescription": "Find properties by name, list working documents and reports by property or date, and summarize individual records with links. Birdrock access is read-only and follows the permissions of your signed-in account.",
+        "developerName": "Birdrock",
+        "category": "Productivity",
+        "capabilities": [
+          "Find properties by name",
+          "Read working documents",
+          "Read reports"
+        ],
+        "websiteURL": "https://birdrockres.com/",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png",
+        "defaultPrompt": [
+          "Find a property in Birdrock.",
+          "List recent reports for a property.",
+          "Summarize a Birdrock working document and link to it."
+        ]
+      },
+      "onboardingSkill": "./skills/birdrock-setup/SKILL.md"
+    }
+  }
+}

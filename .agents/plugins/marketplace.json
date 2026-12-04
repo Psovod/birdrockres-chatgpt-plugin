@@ -1,0 +1,20 @@
+{
+  "name": "birdrock-marketplace",
+  "interface": {
+    "displayName": "Birdrock"
+  },
+  "plugins": [
+    {
+      "name": "birdrock",
+      "source": {
+        "source": "local",
+        "path": "./plugins/birdrock"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
