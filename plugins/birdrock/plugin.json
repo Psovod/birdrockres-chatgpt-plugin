@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "birdrock",
-  "version": "1.1.0",
-  "description": "Find Birdrock properties, working documents, and reports. Read and summarize records from your connected account with source links.",
+  "version": "1.2.0",
+  "description": "Find Birdrock properties, work orders, working documents, and reports. Read and summarize records from your connected account with source links.",
   "author": {
     "name": "Birdrock",
     "url": "https://birdrockres.com/"
@@ -17,22 +17,23 @@
     "com.openai": {
       "interface": {
         "displayName": "Birdrock",
-        "shortDescription": "Properties, docs, and reports",
-        "longDescription": "Find properties by name, list working documents and reports by property or date, and summarize individual records with links. Birdrock access is read-only and follows the permissions of your signed-in account.",
+        "shortDescription": "Property records and work orders",
+        "longDescription": "Find properties by name, list work orders, working documents, and reports by property or date, and summarize records with links. Birdrock access is read-only and follows the permissions of your signed-in account.",
         "developerName": "Birdrock",
         "category": "Productivity",
         "capabilities": [
           "Find properties by name",
-          "Read working documents",
+          "Read work orders",
+          "Read documents and inspection statuses",
           "Read reports"
         ],
         "websiteURL": "https://birdrockres.com/",
         "logo": "./assets/logo.png",
         "composerIcon": "./assets/logo.png",
         "defaultPrompt": [
-          "Find a property in Birdrock.",
+          "Find and summarize work orders for a property.",
           "List recent reports for a property.",
-          "Summarize a Birdrock working document and link to it."
+          "Which kitchen items were marked Bad in a Birdrock inspection?"
         ]
       },
       "onboardingSkill": "./skills/birdrock-setup/SKILL.md"
