@@ -1,8 +1,17 @@
 # Birdrock marketplace
 
-One GitHub import keeps the Birdrock plugin package up to date in a ChatGPT workspace. The package includes the Birdrock mobile logo, records and setup skills, and the production MCP address with OAuth client metadata discovery.
+The Birdrock marketplace includes the mobile logo, records and setup skills, and the production MCP server. Codex desktop and ChatGPT web use the same Birdrock account and approve their connections separately.
 
-## Import once per workspace
+## Codex desktop
+
+1. In Codex, open **Plugins** and add `Psovod/birdrockres-chatgpt-plugin` as a GitHub marketplace. Open the marketplace and install **Birdrock**.
+2. In Birdrock's plugin details, open the settings gear beside **Birdrock** under **MCP servers** and select **Authenticate**. You can also find the server under **Settings → MCP servers**.
+3. Sign in on the Birdrock page and approve the connection. The browser returns authorization to Codex on a local callback.
+4. Open a new Codex chat, select Birdrock, and try a property lookup. To revoke access, open Birdrock's **Connected apps**, select **Codex**, and choose **Revoke access**.
+
+[Codex MCP setup](https://learn.chatgpt.com/docs/extend/mcp#configure-in-the-chatgpt-desktop-app)
+
+## ChatGPT web workspace
 
 1. Open [ChatGPT Admin Console](https://admin.openai.com) and select the intended workspace.
 2. Go to **Plugins â†’ Add â†’ Import marketplace**.
@@ -12,7 +21,7 @@ One GitHub import keeps the Birdrock plugin package up to date in a ChatGPT work
 
 [OpenAI marketplace import guide](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github)
 
-## Connect live Birdrock tools
+### Connect live Birdrock tools
 
 Each workspace can reuse its existing production Birdrock app. If it needs one, open **ChatGPT Plugins â†’ + â†’ Add custom MCP server**. Use `https://api.birdrockres.com/mcp`, choose **OAuth**, select **CIMD** if shown, and leave the client ID and secret blank. Create the app and make it available to the intended workspace roles.
 
